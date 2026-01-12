@@ -8,8 +8,6 @@ import cors from "cors"
 import { config as dotenvConfig } from "dotenv"
 dotenvConfig()
 
-process.loadEnvFile()
-
 const PORT = process.env.PORT
 
 const server = express()
